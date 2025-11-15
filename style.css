@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.color-div {
+    height: 300px;
+    width: 300px;
+    border: 5px solid rgb(155, 155, 155);
+    border-radius: 5px;
+    background-color: aquamarine;
+}
+
+#btn {
+    padding: 0.5rem 1rem;
+    font-size: 1.2rem;
+    border-radius: 0.2rem;
+    border: none;
+    background-color: rgb(255, 208, 136);
+    cursor: pointer;
+    transition: all ease 0.1s;
+}
+
+#btn:active {
+    scale: 0.9;
+}
